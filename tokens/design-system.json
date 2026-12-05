@@ -1,0 +1,129 @@
+{
+  "assetGroups": {
+    "Exports": {
+      "files": {
+        "icx-cover-852x316.jpg": {
+          "blob": "055808deddee46cfd83c021a37f95bab",
+          "name": "icx-cover-852x316.jpg",
+          "size": 55185,
+          "type": "image/jpeg"
+        },
+        "icx-logo-blue-text-512.png": {
+          "blob": "85a93c6fa4396cc589b9763d44b7f811",
+          "name": "icx-logo-blue-text-512.png",
+          "size": 35874,
+          "type": "image/png"
+        },
+        "icx-logo-on-black-1024x720.jpg": {
+          "blob": "c6a342c4ad6de00049f3037ce99e005c",
+          "name": "icx-logo-on-black-1024x720.jpg",
+          "size": 57791,
+          "type": "image/jpeg"
+        },
+        "icx-logo-transparent-1622x1155.png": {
+          "blob": "31524c9ecbde1802f72c6108e3662a18",
+          "name": "icx-logo-transparent-1622x1155.png",
+          "size": 49883,
+          "type": "image/png"
+        },
+        "icx-logo-white-text-512.png": {
+          "blob": "4dde46ac8a963e71cf5a9ff2e05af492",
+          "name": "icx-logo-white-text-512.png",
+          "size": 36162,
+          "type": "image/png"
+        },
+        "icx-mark-512.png": {
+          "blob": "450f2a5ca2ec66dfac503a0c55a1a3bb",
+          "name": "icx-mark-512.png",
+          "size": 29521,
+          "type": "image/png"
+        },
+        "icx-profile-1024.jpg": {
+          "blob": "0d7ccc0cc467e7f20e8925a33abeec26",
+          "name": "icx-profile-1024.jpg",
+          "size": 63879,
+          "type": "image/jpeg"
+        }
+      },
+      "name": "Exports",
+      "order": [
+        "icx-profile-1024.jpg",
+        "icx-cover-852x316.jpg",
+        "icx-logo-on-black-1024x720.jpg",
+        "icx-logo-transparent-1622x1155.png",
+        "icx-logo-white-text-512.png",
+        "icx-logo-blue-text-512.png",
+        "icx-mark-512.png"
+      ],
+      "tile": "m"
+    },
+    "Logos": {
+      "files": {
+        "icx-logo-mono-black.svg": {
+          "blob": "a638a4827532bbd1c4d3bd6efb842066",
+          "name": "icx-logo-mono-black.svg",
+          "size": 12083,
+          "type": "image/svg+xml"
+        },
+        "icx-logo-mono-white.svg": {
+          "blob": "5ae1dad365c8d43005e71f02df4e7398",
+          "name": "icx-logo-mono-white.svg",
+          "size": 12083,
+          "type": "image/svg+xml"
+        },
+        "icx-logo-on-dark.svg": {
+          "blob": "b8400dc1fc122ad72d19079bdd3275a0",
+          "name": "icx-logo-on-dark.svg",
+          "size": 12083,
+          "type": "image/svg+xml"
+        },
+        "icx-logo-on-light.svg": {
+          "blob": "563a5d53a4beeec46075350c306a928a",
+          "name": "icx-logo-on-light.svg",
+          "size": 12083,
+          "type": "image/svg+xml"
+        },
+        "icx-mark.svg": {
+          "blob": "6849d29137f412cb0ac495189a121ef0",
+          "name": "icx-mark.svg",
+          "size": 3684,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Logos",
+      "order": [
+        "icx-logo-on-dark.svg",
+        "icx-logo-on-light.svg",
+        "icx-mark.svg",
+        "icx-logo-mono-white.svg",
+        "icx-logo-mono-black.svg"
+      ],
+      "tile": "l"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-12-05T20:56:00Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "Logos",
+    "Exports"
+  ],
+  "lastChange": {
+    "at": "2026-12-05T20:56:00Z",
+    "by": "Claude",
+    "note": "Initial ICX brand system from the designer's logo source files and ESI alliance data.",
+    "via": "claude.ai"
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "ICX",
+  "sections": {},
+  "title": "Inner Circle Excavations",
+  "v": 3
+}

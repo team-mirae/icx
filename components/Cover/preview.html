@@ -1,0 +1,61 @@
+<!-- @dsCard height=328 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Inner Circle Excavations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400&family=Chakra+Petch:wght@700&display=swap">
+<style>
+/* Token fallback so this file also opens on its own in a browser. Source: tokens/tokens.json */
+:root{--icx-blue:#1875f1;--icx-blue-deep:#135fc7;--icx-yellow:#ffc800;--icx-yellow-deep:#9c7300;--excavator-white:#e6e7e8;--logo-black:#000000;--highlight:var(--icx-yellow);--bg:#0a111d;--surface:#121c2c;--border:#22304a;--text:#e6e7e8;--muted:#93a0b4;--accent:#3d8cf5;--highlight-text:#ffc800;--on-yellow:#0c1626;--on-blue:#ffffff;--focus-ring:var(--icx-yellow);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--radius-0:0px;--radius-sm:2px;--radius-tile:8%;--font-display:"Chakra Petch", "Bahnschrift", system-ui, sans-serif;--font-sans:"Barlow", system-ui, sans-serif;--font-mono:"JetBrains Mono", ui-monospace, monospace;}
+@media (prefers-color-scheme: light){:root:not([data-theme]){--icx-blue:#1875f1;--icx-blue-deep:#135fc7;--icx-yellow:#ffc800;--icx-yellow-deep:#9c7300;--excavator-white:#e6e7e8;--logo-black:#000000;--highlight:var(--icx-yellow-deep);--bg:#f4f5f6;--surface:#e6e7e8;--border:#cfd2d6;--text:#0c1626;--muted:#4f5a6a;--accent:var(--icx-blue-deep);--highlight-text:#7a5d00;--on-yellow:#0c1626;--on-blue:#ffffff;--focus-ring:var(--icx-blue-deep);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--radius-0:0px;--radius-sm:2px;--radius-tile:8%;--font-display:"Chakra Petch", "Bahnschrift", system-ui, sans-serif;--font-sans:"Barlow", system-ui, sans-serif;--font-mono:"JetBrains Mono", ui-monospace, monospace;}}
+[data-theme="light"]{--icx-blue:#1875f1;--icx-blue-deep:#135fc7;--icx-yellow:#ffc800;--icx-yellow-deep:#9c7300;--excavator-white:#e6e7e8;--logo-black:#000000;--highlight:var(--icx-yellow-deep);--bg:#f4f5f6;--surface:#e6e7e8;--border:#cfd2d6;--text:#0c1626;--muted:#4f5a6a;--accent:var(--icx-blue-deep);--highlight-text:#7a5d00;--on-yellow:#0c1626;--on-blue:#ffffff;--focus-ring:var(--icx-blue-deep);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--radius-0:0px;--radius-sm:2px;--radius-tile:8%;--font-display:"Chakra Petch", "Bahnschrift", system-ui, sans-serif;--font-sans:"Barlow", system-ui, sans-serif;--font-mono:"JetBrains Mono", ui-monospace, monospace;}
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); overflow: hidden; }
+  .cover { position: relative; width: 960px; height: 328px; overflow: hidden; }
+  .band { position: absolute; top: 0; left: 0; width: 960px; height: 112px; }
+  .band svg { display: block; width: 960px; height: 112px; }
+  .blue { fill: var(--icx-blue); }
+  .yellow { fill: var(--icx-yellow); }
+  .ink { fill: var(--text); }
+  .words { position: absolute; left: var(--space-6); right: var(--space-6); bottom: var(--space-6); max-width: 912px; }
+  .name { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 64px; line-height: .95; letter-spacing: .01em; color: var(--text); }
+  .tag { margin: var(--space-2) 0 0 2px; font-size: 14px; line-height: 20px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="band" aria-hidden="true">
+<svg viewBox="0 0 960 112" width="960" height="112">
+<!--
+  blocks      icx-blue 432×120 slab bled off the top (largest, the primary) · icx-yellow parallelogram 96 wide, slanted like the X's yellow leg · text 296×88 (excavator-white in dark, ink in light) bled off the right edge — about 30% of the cover
+  arrangement a strip of unequal bands, the way the lockup reads: blue letters, the yellow leg, then the plate
+  pattern     hazard dashes, from the mark's own yellow dash row: eleven 24×8 parallelograms, skewed 8 like the logo's, cut into the slab at a space-8 + space-1 (36) pitch
+  scales      sides in space-2 multiples; gutters space-4; dash height space-2; corners radius-0 (the mark is square)
+-->
+<rect class="blue" x="24" y="-8" width="432" height="120"/>
+<polygon class="yellow" points="472,-8 568,-8 664,112 568,112"/>
+<rect class="ink" x="680" y="24" width="296" height="88"/>
+<g class="yellow">
+<polygon points="48,84 72,84 64,92 40,92"/>
+<polygon points="84,84 108,84 100,92 76,92"/>
+<polygon points="120,84 144,84 136,92 112,92"/>
+<polygon points="156,84 180,84 172,92 148,92"/>
+<polygon points="192,84 216,84 208,92 184,92"/>
+<polygon points="228,84 252,84 244,92 220,92"/>
+<polygon points="264,84 288,84 280,92 256,92"/>
+<polygon points="300,84 324,84 316,92 292,92"/>
+<polygon points="336,84 360,84 352,92 328,92"/>
+<polygon points="372,84 396,84 388,92 364,92"/>
+<polygon points="408,84 432,84 424,92 400,92"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Inner Circle<br>Excavations</h1>
+<p class="tag">EVE Online alliance &lt;ICX&gt; · founded 2026</p>
+</div>
+</div>
+</body>
+</html>
