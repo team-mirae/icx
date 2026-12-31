@@ -26,5 +26,6 @@
 
 ## Web
 
+- **Address:** the homepage is [highsec.dev](https://highsec.dev). Write it in lowercase as `highsec.dev`, without `https://` or `www`.
 - Dark theme by default. Use the `bg` and `surface` tokens, `text` and `muted` for copy, and `accent` for links.
 - Favicon: [`icx-mark-128.png`](../assets/png/marks/icx-mark-128.png), scaled down by the browser.

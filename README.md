@@ -7,7 +7,7 @@
 
 # Inner Circle Excavations — Brand Identity
 
-The official brand guidelines, design tokens and logo files for **Inner Circle Excavations `<ICX>`**, an EVE Online alliance. The identity is owned by **미래 리서치 (Mirae Research)**.
+The official brand guidelines, design tokens and logo files for **Inner Circle Excavations `<ICX>`**, an EVE Online alliance. The identity is owned by **미래 리서치 (Mirae Research)**. Homepage: [highsec.dev](https://highsec.dev)
 
 [![CI](https://github.com/team-mirae/icx/actions/workflows/ci.yml/badge.svg)](https://github.com/team-mirae/icx/actions/workflows/ci.yml)
 

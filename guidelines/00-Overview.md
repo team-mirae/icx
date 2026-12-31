@@ -8,6 +8,7 @@ Brand identity for **Inner Circle Excavations (ICX)**, an EVE Online alliance. T
 | --- | --- |
 | Name | Inner Circle Excavations |
 | Ticker | `<ICX>` |
+| Homepage | [highsec.dev](https://highsec.dev) |
 | Alliance ID | `99014689` |
 | Founded | 4 January 2026 |
 | Executor corporation | Saikanen House `[SKNH]` |
